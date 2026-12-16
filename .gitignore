@@ -1,0 +1,10 @@
+# Данные с переписками в репозиторий не кладём
+train.csv
+val.csv
+test.csv
+artifacts/
+.venv/
+__pycache__/
+.DS_Store
+.env
+catboost_info/

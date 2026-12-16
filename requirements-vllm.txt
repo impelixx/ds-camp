@@ -1,0 +1,5 @@
+# Отдельное окружение для Qwen2.5-32B-AWQ через vLLM (роли сумм, experiments/llm/role_teacher.py).
+# vLLM 0.6.6 тянет torch 2.5.1 и несовместим с transformers 5 из основного окружения.
+#   python -m venv .venv-vllm && .venv-vllm/bin/pip install -r requirements.txt -r requirements-vllm.txt
+vllm==0.6.6.post1
+transformers==4.48.3

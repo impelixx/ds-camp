@@ -1,0 +1,10 @@
+# Основное окружение для полной версии на одной GPU A100/H100 (CUDA 12.x), проверено на Linux,
+# Python 3.11. Ставить поверх requirements.txt: pip install -r requirements.txt -r requirements-gpu.txt
+# Для ядер Triton нужен компилятор C (apt-get install build-essential).
+torch==2.7.1
+transformers==5.27.1
+peft==0.22.0
+accelerate
+# Ядра линейного внимания Qwen3.5: без них обучение в несколько раз медленнее
+flash-linear-attention==0.6.1
+causal-conv1d @ https://github.com/Dao-AILab/causal-conv1d/releases/download/v1.7.0/causal_conv1d-1.7.0%2Bcu12torch2.7cxx11abiTRUE-cp311-cp311-linux_x86_64.whl
